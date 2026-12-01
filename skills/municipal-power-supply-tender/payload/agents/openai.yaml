@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "市政供电系统招投标商机"
+display_name_en: "Municipal Power Supply Tender Opportunities"
+short_description: "查询市政供电系统招标与中标公告候选，保留市政任务范围、公告阶段及原文核验边界"
+description: "围绕市政供电系统及用户指定的相近表达整理招标和中标公告，不把一般电气工程自动当市政项目，不将中标结果当正在报名商机，不推定参数、资质或可分包。"
+default_prompt: "使用 $municipal-power-supply-tender 查询市政供电系统招投标商机，默认合并招标和中标首页，按公告阶段区分并保留原文链接。"
+examples_zh:
+  - "查近30天全国“市政供电系统”招标和中标公告，先给我第一页。"
+  - "查广东近30天的市政供配电招标和中标公告，按公告阶段区分。"
+  - "核验我提供的市政供电系统公告，整理采购范围、供货施工边界、资格和截止时间。"
+examples_en:
+  - "Find nationwide municipal power supply system tender and award notices from the last 30 days; show the first page only."
+  - "Find municipal power distribution tender and award notices in Guangdong from the last 30 days and distinguish their stages."
+  - "Review my municipal power supply notice for scope, supply versus construction responsibilities, eligibility, and deadlines."
+interface:
+  display_name: "市政供电系统招投标商机"
+  short_description: "查询市政供电系统招标与中标公告候选，保留市政任务范围、公告阶段及原文核验边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $municipal-power-supply-tender 查询市政供电系统招投标商机，默认合并招标和中标首页，按公告阶段区分并保留原文链接。"
